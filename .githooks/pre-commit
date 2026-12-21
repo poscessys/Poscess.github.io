@@ -1,0 +1,26 @@
+#!/bin/sh
+set -e
+unset $(git rev-parse --local-env-vars)
+# The hub is edited through the browser most of the time, which is exactly when a
+# page drifts out of the sitemap, a canonical starts pointing at a host nobody
+# owns, or a footer stops naming the publisher. scripts/check-site.mjs is the
+# whole of that, and tests/site.test.js is what proves it still bites.
+node scripts/check-site.mjs || {
+  echo "pre-commit: the site check above is what a push would publish. Fix it, or" >&2
+  echo "pre-commit: commit with --no-verify only when you mean to ship that state." >&2
+  exit 1
+}
+# The suite is skipped only when this commit was made from inside the suite: node
+# marks a test process with NODE_TEST_CONTEXT, and a commit that re-ran the whole
+# suite would be a commit that re-ran the whole suite forever. The site check and
+# the attribution check still run, which is what a nested commit needs them for.
+if [ -z "${NODE_TEST_CONTEXT:-}" ]; then
+  node --test tests/*.test.js || {
+    echo "pre-commit: the guard tests failed, so the checks above cannot be trusted." >&2
+    exit 1
+  }
+fi
+node scripts/check-attribution.mjs --worktree || {
+  echo "pre-commit: this project credits people, not tools." >&2
+  exit 1
+}

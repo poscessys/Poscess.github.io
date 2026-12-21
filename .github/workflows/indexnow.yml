@@ -1,0 +1,36 @@
+name: Notify IndexNow
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "**.html"
+      - "**.md"
+      - llms.txt
+      - sitemap.xml
+      - d3f0b4c8a1527e94b6c2d80af41e79c3.txt
+      - scripts/submit-indexnow.mjs
+      - .github/workflows/indexnow.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-main
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Validate submission payload
+        run: node scripts/submit-indexnow.mjs --dry-run
+      - name: Notify IndexNow
+        run: node scripts/submit-indexnow.mjs

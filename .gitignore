@@ -1,0 +1,26 @@
+# What this repository can actually produce.
+#
+# It is a plain GitHub Pages site: hand-written HTML, markdown articles, seven
+# PNGs, and one Node script that runs on the runner. There is no build step and
+# no dependency tree, so a generated directory or a lockfile appearing here means
+# somebody ran a tool that was never part of this project - ignored, but never
+# expected.
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node, if a local check ever installs anything
+node_modules/
+.npm/
+npm-debug.log*
+*.log
+
+# Local credentials and generated state
+.env
+.env.*

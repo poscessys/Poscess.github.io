@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retail POS User Access Review Checklist | Poscess</title>
+  <meta name="description" content="A practical checklist for reviewing staff roles, sensitive billing actions, offline access, leavers, integrations, and evidence in retail POS software.">
+  <link rel="canonical" href="https://poscess.github.io/retail-pos-user-access-review-checklist.html">
+  <link rel="alternate" href="retail-pos-user-access-review-checklist.md" type="text/markdown">
+  <link rel="describedby" href="llms.txt" type="text/markdown">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Retail POS User Access Review Checklist",
+    "description": "A practical checklist for reviewing POS accounts, roles, sensitive actions, offline enforcement, leavers, integrations, and retained evidence.",
+    "datePublished": "2026-09-12",
+    "dateModified": "2026-09-12",
+    "url": "https://poscess.github.io/retail-pos-user-access-review-checklist.html",
+    "author": { "@type": "Organization", "name": "Poscess", "url": "https://poscess.github.io/" },
+    "about": { "@type": "SoftwareApplication", "name": "Poscess POS", "applicationCategory": "BusinessApplication", "url": "https://poscess.github.io/" }
+  }
+  </script>
+  <style>
+    :root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182026; background: #f4f7f8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 56px; }
+    a { color: #087864; }
+    .brand { display: flex; align-items: center; gap: 12px; color: #182026; text-decoration: none; font-weight: 700; }
+    .brand img { width: 42px; height: 42px; object-fit: contain; }
+    article { margin-top: 34px; }
+    h1 { max-width: 780px; margin: 0; font-size: 42px; line-height: 1.12; letter-spacing: 0; }
+    .lead { max-width: 780px; color: #4b5963; font-size: 19px; line-height: 1.6; }
+    h2 { margin-top: 38px; font-size: 25px; letter-spacing: 0; }
+    p, li { line-height: 1.65; }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { padding: 13px 14px; border: 1px solid #ccd7dc; text-align: left; vertical-align: top; line-height: 1.45; }
+    th { background: #e8f3f0; }
+    .callout { border-left: 4px solid #14947b; padding: 4px 0 4px 18px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px; }
+    .actions a { padding: 11px 15px; border: 1px solid #087864; border-radius: 6px; background: #fff; font-weight: 650; text-decoration: none; }
+    .actions a:first-child { color: #fff; background: #087864; }
+    footer { margin-top: 42px; padding-top: 20px; border-top: 1px solid #ccd7dc; color: #66747c; font-size: 14px; }
+    @media (max-width: 680px) { h1 { font-size: 34px; } .table-wrap { overflow-x: auto; } table { min-width: 760px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="index.html"><img src="assets/brand/poscess.svg" alt="" width="42" height="42"><span>Poscess POS</span></a>
+    <article>
+      <h1>Retail POS User Access Review Checklist</h1>
+      <p class="lead">Review who can use the POS, what each identity can do, and whether access still matches the person's job and the store's operating model.</p>
+
+      <h2>Build the access register</h2>
+      <ul>
+        <li>Record every staff, manager, administrator, service, integration, and support account.</li>
+        <li>Name an owner for each account and role; investigate accounts with no current owner.</li>
+        <li>Record the locations, tills, reports, settings, APIs, and administration tools each identity can reach.</li>
+        <li>Separate individual accounts from emergency, device, service, and integration identities.</li>
+      </ul>
+
+      <h2>Review joiners, movers, and leavers</h2>
+      <ul>
+        <li>Give new staff only the permissions needed for their current duties.</li>
+        <li>Recheck access after a role, location, employment, or supplier relationship changes.</li>
+        <li>Disable departed or suspended users promptly while preserving required transaction history.</li>
+        <li>Expire temporary access and retain its approver, purpose, and end time.</li>
+      </ul>
+
+      <h2>Test sensitive POS actions</h2>
+      <div class="table-wrap"><table><thead><tr><th>Action</th><th>Review question</th><th>Evidence</th></tr></thead><tbody>
+        <tr><td>Discounts and overrides</td><td>Can only approved roles change a price or apply a discretionary discount?</td><td>Test transaction, user, reason, and approval.</td></tr>
+        <tr><td>Voids, refunds, and returns</td><td>Are completed-sale changes attributable and independently reviewable?</td><td>Original sale, action, operator, reason, and reviewer.</td></tr>
+        <tr><td>Cash drawer and close</td><td>Are manual opens, cash movements, and closeout changes restricted?</td><td>Drawer event, shift, variance, and approval.</td></tr>
+        <tr><td>Stock and purchasing</td><td>Can staff alter quantity, cost, receiving, or supplier records beyond their duties?</td><td>Before and after values, operator, source record, and review.</td></tr>
+        <tr><td>Reports and exports</td><td>Are customer, sales, tax, and staff exports limited to people who need them?</td><td>Export type, requester, time, and purpose.</td></tr>
+        <tr><td>Settings and integrations</td><td>Can only administrators change taxes, payments, synchronization, backups, or API credentials?</td><td>Change, approver, validation, and rollback plan.</td></tr>
+      </tbody></table></div>
+
+      <h2>Check real operating conditions</h2>
+      <ul>
+        <li>Test permissions on the exact desktop, browser, handset, and back-office paths staff use.</li>
+        <li>Verify that Offline POS operation does not silently bypass authorization or lose attribution.</li>
+        <li>For Online/Offline POS deployments, test access against local and hosted servers and after synchronization resumes.</li>
+        <li>Avoid shared staff accounts. Where a device identity is unavoidable, keep staff actions separately attributable.</li>
+        <li>Confirm passwords, sessions, recovery methods, support access, and stored credentials follow the organization's policy.</li>
+      </ul>
+
+      <h2>Reconcile and repeat</h2>
+      <div class="callout"><p>Investigate dormant, duplicate, excessive, or unexplained access instead of merely recertifying it.</p></div>
+      <p>Compare the register with current staff, contractors, locations, devices, integrations, and support arrangements. Record removals, reductions, exceptions, owners, due dates, and completion evidence. Repeat after material changes and on a defined schedule.</p>
+
+      <p><a href="https://poscess.github.io/">Poscess</a> is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the <a href="https://github.com/poscessys/POS-releases/releases/latest">latest release page</a>.</p>
+      <div class="actions"><a href="https://poscess.github.io/">Visit Poscess</a><a href="retail-pos-incident-response-checklist.html">Incident response</a></div>
+    </article>
+    <footer>Practical access-review guidance from Poscess.</footer>
+  </main>
+</body>
+</html>

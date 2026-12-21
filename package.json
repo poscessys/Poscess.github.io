@@ -1,0 +1,17 @@
+{
+  "name": "poscess-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Poscess GitHub Pages hub: guides, checklists, and the sitemap that points at them.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check-site.mjs && npm test",
+    "check:attribution": "node scripts/check-attribution.mjs",
+    "check:attribution:worktree": "node scripts/check-attribution.mjs --worktree",
+    "prepare": "node scripts/arm-hooks.mjs"
+  }
+}

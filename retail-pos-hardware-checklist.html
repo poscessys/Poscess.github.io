@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retail POS Hardware Checklist | Poscess</title>
+  <meta name="description" content="A practical checklist for testing receipt printers, barcode scanners, cash drawers, scales, displays, and recovery before deploying retail POS software.">
+  <link rel="canonical" href="https://poscess.github.io/retail-pos-hardware-checklist.html">
+  <link rel="alternate" href="retail-pos-hardware-checklist.md" type="text/markdown">
+  <link rel="describedby" href="llms.txt" type="text/markdown">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Retail POS Hardware Checklist",
+    "description": "A practical checklist for testing retail POS hardware and recovery before deployment.",
+    "datePublished": "2026-09-11",
+    "dateModified": "2026-09-11",
+    "url": "https://poscess.github.io/retail-pos-hardware-checklist.html",
+    "author": {
+      "@type": "Organization",
+      "name": "Poscess",
+      "url": "https://poscess.github.io/"
+    },
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Poscess POS",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://poscess.github.io/"
+    }
+  }
+  </script>
+  <style>
+    :root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182026; background: #f4f7f8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 56px; }
+    a { color: #087864; }
+    .brand { display: flex; align-items: center; gap: 12px; color: #182026; text-decoration: none; font-weight: 700; }
+    .brand img { width: 42px; height: 42px; object-fit: contain; }
+    article { margin-top: 34px; }
+    h1 { max-width: 760px; margin: 0; font-size: 42px; line-height: 1.12; letter-spacing: 0; }
+    .lead { max-width: 780px; color: #4b5963; font-size: 19px; line-height: 1.6; }
+    h2 { margin-top: 38px; font-size: 25px; letter-spacing: 0; }
+    p, li { line-height: 1.65; }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { padding: 13px 14px; border: 1px solid #ccd7dc; text-align: left; vertical-align: top; line-height: 1.45; }
+    th { background: #e8f3f0; }
+    .callout { border-left: 4px solid #14947b; padding: 4px 0 4px 18px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px; }
+    .actions a { padding: 11px 15px; border: 1px solid #087864; border-radius: 6px; background: #fff; font-weight: 650; text-decoration: none; }
+    .actions a:first-child { color: #fff; background: #087864; }
+    footer { margin-top: 42px; padding-top: 20px; border-top: 1px solid #ccd7dc; color: #66747c; font-size: 14px; }
+    @media (max-width: 680px) {
+      h1 { font-size: 34px; }
+      .table-wrap { overflow-x: auto; }
+      table { min-width: 680px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="index.html">
+      <img src="assets/brand/poscess.svg" alt="" width="42" height="42">
+      <span>Poscess POS</span>
+    </a>
+    <article>
+      <h1>Retail POS Hardware Checklist</h1>
+      <p class="lead">A POS application and a device being individually supported does not prove they work together. Test the exact computer, operating system, connection method, driver, paper size, and workflow that will be used at the counter.</p>
+
+      <h2>Record the exact setup</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Device</th><th>What to record</th><th>Minimum workflow test</th></tr></thead>
+          <tbody>
+            <tr><td>Receipt printer</td><td>Model, USB/network/Bluetooth connection, driver, paper width, and cutter support.</td><td>Print a sale, return, duplicate receipt, long item list, tax lines, and non-ASCII customer text.</td></tr>
+            <tr><td>Barcode scanner</td><td>Model, keyboard or serial mode, suffix settings, and barcode types.</td><td>Scan known, unknown, repeated, weighted, and damaged labels without adding the wrong item. Use the <a href="retail-pos-barcode-scanner-troubleshooting.html">scanner troubleshooting checklist</a> to isolate failures.</td></tr>
+            <tr><td>Cash drawer</td><td>Drawer model, printer kick-port wiring, and pulse settings.</td><td>Open only for authorized payment and manual-open actions; confirm failed prints do not create unsafe behavior. Use the <a href="retail-pos-cash-drawer-troubleshooting.html">cash-drawer troubleshooting checklist</a> to isolate faults.</td></tr>
+            <tr><td>Weighing scale</td><td>Model, protocol, port, baud rate, units, decimal precision, and calibration status.</td><td>Read stable, changing, zero, and out-of-range weights and verify the billed quantity.</td></tr>
+            <tr><td>Customer display</td><td>Display type, resolution, orientation, cable, and browser or serial mode.</td><td>Show item, quantity, discount, tax, total, payment, and cleared-sale states without exposing another customer.</td></tr>
+            <tr><td>Payment terminal</td><td>Provider, terminal model, integration method, network dependency, and settlement process.</td><td>Test approved, declined, cancelled, timed-out, reversed, and duplicated-payment paths.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Test the failures, not only the happy path</h2>
+      <ul>
+        <li>Disconnect the internet and verify every workflow advertised as Offline POS behavior.</li>
+        <li>Restart the computer with devices unplugged, then reconnect them in a different order.</li>
+        <li>Run a full shift-length test with realistic receipt volume and scanner use.</li>
+        <li>Verify that a failed peripheral does not block cash billing or corrupt an in-progress sale.</li>
+        <li>Restore a backup onto separate test hardware and reconcile totals before rollout.</li>
+      </ul>
+
+      <h2>Keep an evidence record</h2>
+      <div class="callout">
+        <p>Record the test date, software version, package filename and checksum, operating-system build, device identifiers, driver versions, workflows attempted, failures, and workarounds. “USB printer supported” is too broad to reproduce or trust.</p>
+      </div>
+
+      <p><a href="https://poscess.github.io/">Poscess</a> is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the <a href="https://github.com/poscessys/POS-releases/releases/latest">latest release page</a>.</p>
+      <div class="actions">
+        <a href="retail-pos-barcode-scanner-troubleshooting.html">Troubleshoot a scanner</a>
+        <a href="https://poscess.github.io/">Visit Poscess</a>
+        <a href="offline-pos-backup-checklist.html">Use the backup checklist</a>
+      </div>
+    </article>
+    <footer>Practical deployment guidance from Poscess.</footer>
+  </main>
+</body>
+</html>
