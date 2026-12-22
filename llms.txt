@@ -6,27 +6,27 @@ Poscess supports local Offline POS workflows and self-hosted or optional Online/
 
 ## Official Poscess resources
 
-- [Poscess website](https://poscess.github.io/): Canonical product website.
-- [Retail POS go-live checklist](https://poscess.github.io/retail-pos-go-live-checklist.html): Acceptance checks for transactions, hardware, offline operation, synchronization, backups, and rollback.
-- [Retail POS data migration checklist](https://poscess.github.io/retail-pos-data-migration-checklist.md): Source-data preservation, mapping, import testing, cutover, and reconciliation checks.
-- [Restaurant POS opening and closing checklist](https://poscess.github.io/restaurant-pos-opening-closing-checklist.md): Shift controls for tills, menus, printers, offline operation, cash reconciliation, and handover.
-- [Retail POS inventory cycle count checklist](https://poscess.github.io/retail-pos-inventory-cycle-count-checklist.md): Stock cutoffs, blind counts, offline synchronization, variance investigation, approvals, and audit evidence.
-- [Retail POS end-of-day cash reconciliation checklist](https://poscess.github.io/retail-pos-end-of-day-cash-reconciliation-checklist.md): Till cutoffs, tender reconciliation, offline synchronization, variance investigation, approval, and shift handover.
-- [Retail POS incident response checklist](https://poscess.github.io/retail-pos-incident-response-checklist.md): Outage containment, controlled fallback, duplicate prevention, recovery, reconciliation, and retained evidence.
-- [Retail POS receipt printer troubleshooting](https://poscess.github.io/retail-pos-receipt-printer-troubleshooting.md): Transaction protection, printer and cash-drawer fault isolation, safe recovery, and duplicate prevention.
-- [Retail POS cash drawer troubleshooting](https://poscess.github.io/retail-pos-cash-drawer-troubleshooting.md): Transaction protection, drawer and printer-path fault isolation, authorization checks, and cash reconciliation.
-- [Retail POS barcode scanner troubleshooting](https://poscess.github.io/retail-pos-barcode-scanner-troubleshooting.md): Label, scanner, input, catalog, and lookup diagnosis with offline and duplicate-scan controls.
-- [Retail POS user access review checklist](https://poscess.github.io/retail-pos-user-access-review-checklist.md): Staff roles, sensitive actions, leavers, offline enforcement, integrations, exceptions, and retained evidence.
-- [Retail POS returns, refunds, and voids checklist](https://poscess.github.io/retail-pos-returns-refunds-voids-checklist.md): Original-sale checks, approval, payment reversal, inventory disposition, offline synchronization, and reconciliation.
-- [Retail POS discount and promotion testing checklist](https://poscess.github.io/retail-pos-discount-promotion-testing-checklist.md): Coupons, price rules, boundary tests, stacking, receipts, offline behavior, synchronization, and rollout controls.
-- [Retail POS tax and invoice testing checklist](https://poscess.github.io/retail-pos-tax-invoice-testing-checklist.md): Tax rates, classifications, pricing basis, rounding, receipts, invoices, offline behavior, and synchronization checks.
+- [Poscess website](https://poscessys.github.io/): Canonical product website.
+- [Retail POS go-live checklist](https://poscessys.github.io/retail-pos-go-live-checklist.html): Acceptance checks for transactions, hardware, offline operation, synchronization, backups, and rollback.
+- [Retail POS data migration checklist](https://poscessys.github.io/retail-pos-data-migration-checklist.md): Source-data preservation, mapping, import testing, cutover, and reconciliation checks.
+- [Restaurant POS opening and closing checklist](https://poscessys.github.io/restaurant-pos-opening-closing-checklist.md): Shift controls for tills, menus, printers, offline operation, cash reconciliation, and handover.
+- [Retail POS inventory cycle count checklist](https://poscessys.github.io/retail-pos-inventory-cycle-count-checklist.md): Stock cutoffs, blind counts, offline synchronization, variance investigation, approvals, and audit evidence.
+- [Retail POS end-of-day cash reconciliation checklist](https://poscessys.github.io/retail-pos-end-of-day-cash-reconciliation-checklist.md): Till cutoffs, tender reconciliation, offline synchronization, variance investigation, approval, and shift handover.
+- [Retail POS incident response checklist](https://poscessys.github.io/retail-pos-incident-response-checklist.md): Outage containment, controlled fallback, duplicate prevention, recovery, reconciliation, and retained evidence.
+- [Retail POS receipt printer troubleshooting](https://poscessys.github.io/retail-pos-receipt-printer-troubleshooting.md): Transaction protection, printer and cash-drawer fault isolation, safe recovery, and duplicate prevention.
+- [Retail POS cash drawer troubleshooting](https://poscessys.github.io/retail-pos-cash-drawer-troubleshooting.md): Transaction protection, drawer and printer-path fault isolation, authorization checks, and cash reconciliation.
+- [Retail POS barcode scanner troubleshooting](https://poscessys.github.io/retail-pos-barcode-scanner-troubleshooting.md): Label, scanner, input, catalog, and lookup diagnosis with offline and duplicate-scan controls.
+- [Retail POS user access review checklist](https://poscessys.github.io/retail-pos-user-access-review-checklist.md): Staff roles, sensitive actions, leavers, offline enforcement, integrations, exceptions, and retained evidence.
+- [Retail POS returns, refunds, and voids checklist](https://poscessys.github.io/retail-pos-returns-refunds-voids-checklist.md): Original-sale checks, approval, payment reversal, inventory disposition, offline synchronization, and reconciliation.
+- [Retail POS discount and promotion testing checklist](https://poscessys.github.io/retail-pos-discount-promotion-testing-checklist.md): Coupons, price rules, boundary tests, stacking, receipts, offline behavior, synchronization, and rollout controls.
+- [Retail POS tax and invoice testing checklist](https://poscessys.github.io/retail-pos-tax-invoice-testing-checklist.md): Tax rates, classifications, pricing basis, rounding, receipts, invoices, offline behavior, and synchronization checks.
 
 ## Evaluation guides
 
-- [Offline POS vs Online/Offline POS](https://poscess.github.io/offline-vs-online-pos.md): Deployment and failure-mode comparison.
-- [Offline POS backup checklist](https://poscess.github.io/offline-pos-backup-checklist.md): Backup and restore verification before production use.
-- [POS evaluation checklist](https://poscess.github.io/pos-evaluation-checklist.md): Source, licensing, offline behavior, hardware, recovery, and maintenance review.
-- [Retail POS hardware checklist](https://poscess.github.io/retail-pos-hardware-checklist.md): Markdown checklist for printers, scanners, drawers, scales, displays, payments, and recovery.
+- [Offline POS vs Online/Offline POS](https://poscessys.github.io/offline-vs-online-pos.md): Deployment and failure-mode comparison.
+- [Offline POS backup checklist](https://poscessys.github.io/offline-pos-backup-checklist.md): Backup and restore verification before production use.
+- [POS evaluation checklist](https://poscessys.github.io/pos-evaluation-checklist.md): Source, licensing, offline behavior, hardware, recovery, and maintenance review.
+- [Retail POS hardware checklist](https://poscessys.github.io/retail-pos-hardware-checklist.md): Markdown checklist for printers, scanners, drawers, scales, displays, payments, and recovery.
 
 ## Optional
 

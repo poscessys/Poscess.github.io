@@ -189,7 +189,7 @@ test('the armed hook stops a commit that breaks the site, and only that commit',
     assert.equal(first.code, 0, `the clean tree was refused:\n${first.out}`);
     const before = git(t.dir, ['rev-parse', 'HEAD']).out;
 
-    t.edit('index.html', '  <link rel="canonical" href="https://poscess.github.io/">\n', '');
+    t.edit('index.html', '  <link rel="canonical" href="https://poscessys.github.io/">\n', '');
     git(t.dir, ['add', '-A']);
     const res = git(t.dir, ['commit', '-q', '-m', 'docs: drop the canonical']);
     assert.notEqual(res.code, 0, 'a page with no canonical committed through the gate');
@@ -201,7 +201,7 @@ test('the armed hook stops a commit that breaks the site, and only that commit',
     git(t.dir, ['reset', '-q', '--hard', 'HEAD']);
 
     // The gate is a check, not a wall: the owner can ship a known state.
-    t.edit('index.html', '  <link rel="canonical" href="https://poscess.github.io/">\n', '');
+    t.edit('index.html', '  <link rel="canonical" href="https://poscessys.github.io/">\n', '');
     git(t.dir, ['add', '-A']);
     const shipped = git(t.dir, ['commit', '-q', '--no-verify', '-m', 'docs: ship a known gap']);
     assert.equal(shipped.code, 0, shipped.out);

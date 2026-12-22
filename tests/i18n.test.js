@@ -40,7 +40,7 @@ test('an hreflang to a page nobody wrote is named as a ghost', () => {
   const t = copyRepo();
   try {
     t.edit('index.html', `hreflang="fr" href="${O}/fr/"`, `hreflang="fr" href="${O}/fr/migration-checklist/"`);
-    bites(checkSite(t.dir), 'index.html', /hreflang fr announces https:\/\/poscess\.github\.io\/fr\/migration-checklist\/, which no page in the tree serves/);
+    bites(checkSite(t.dir), 'index.html', /hreflang fr announces https:\/\/poscessys\.github\.io\/fr\/migration-checklist\/, which no page in the tree serves/);
   } finally {
     t.done();
   }
@@ -49,11 +49,11 @@ test('an hreflang to a page nobody wrote is named as a ghost', () => {
 test('a translated page that stays silent about its origin makes them compete', () => {
   const t = copyRepo();
   try {
-    t.edit('index.html', '  <link rel="alternate" hreflang="fr" href="https://poscess.github.io/fr/">\n', '');
+    t.edit('index.html', '  <link rel="alternate" hreflang="fr" href="https://poscessys.github.io/fr/">\n', '');
     bites(
       checkSite(t.dir),
       'index.html',
-      /has a fr copy at https:\/\/poscess\.github\.io\/fr\/ it never declares, so the two compete for one query/
+      /has a fr copy at https:\/\/poscessys\.github\.io\/fr\/ it never declares, so the two compete for one query/
     );
   } finally {
     t.done();
@@ -64,11 +64,11 @@ test('a translated page that stays silent about its origin makes them compete', 
 test('the silence is bidirectional: the French hub has to name the English one too', () => {
   const t = copyRepo();
   try {
-    t.edit('fr/index.html', '  <link rel="alternate" hreflang="en" href="https://poscess.github.io/">\n', '');
+    t.edit('fr/index.html', '  <link rel="alternate" hreflang="en" href="https://poscessys.github.io/">\n', '');
     bites(
       checkSite(t.dir),
       'fr/index.html',
-      /has a en copy at https:\/\/poscess\.github\.io\/ it never declares/
+      /has a en copy at https:\/\/poscessys\.github\.io\/ it never declares/
     );
   } finally {
     t.done();
@@ -94,7 +94,7 @@ test('a directory index is canonical with its trailing slash, in either locale',
   const t = copyRepo();
   try {
     t.edit('fr/index.html', `href="${O}/fr/"`, `href="${O}/fr"`);
-    bites(checkSite(t.dir), 'fr/index.html', /canonical https:\/\/poscess\.github\.io\/fr is not https:\/\/poscess\.github\.io\/fr\//);
+    bites(checkSite(t.dir), 'fr/index.html', /canonical https:\/\/poscessys\.github\.io\/fr is not https:\/\/poscessys\.github\.io\/fr\//);
   } finally {
     t.done();
   }
@@ -104,7 +104,7 @@ test('x-default is the default locale or it is nothing', () => {
   const t = copyRepo();
   try {
     t.edit('index.html', `hreflang="x-default" href="${O}/"`, `hreflang="x-default" href="${O}/fr/"`);
-    bites(checkSite(t.dir), 'index.html', /x-default points at https:\/\/poscess\.github\.io\/fr\/, which is not the en copy/);
+    bites(checkSite(t.dir), 'index.html', /x-default points at https:\/\/poscessys\.github\.io\/fr\/, which is not the en copy/);
   } finally {
     t.done();
   }
@@ -118,7 +118,7 @@ test('a locale this site does not serve cannot be announced', () => {
 
     t.write('index.html', t.read('index.html').replace('hreflang="de"', 'hreflang="fr"'));
     t.edit('index.html', `hreflang="fr" href="${O}/"`, `hreflang="fr" href="https://elsewhere.example/fr/"`);
-    bites(checkSite(t.dir), 'index.html', /hreflang fr points at https:\/\/elsewhere\.example\/fr\/, not at poscess\.github\.io/);
+    bites(checkSite(t.dir), 'index.html', /hreflang fr points at https:\/\/elsewhere\.example\/fr\/, not at poscessys\.github\.io/);
   } finally {
     t.done();
   }
@@ -152,7 +152,7 @@ test('an alternate a crawler cannot read is named, not ignored', () => {
 test('a cluster has to land a reader who speaks neither language somewhere', () => {
   const t = copyRepo();
   try {
-    t.edit('index.html', '  <link rel="alternate" hreflang="x-default" href="https://poscess.github.io/">\n', '');
+    t.edit('index.html', '  <link rel="alternate" hreflang="x-default" href="https://poscessys.github.io/">\n', '');
     bites(checkSite(t.dir), 'index.html', /0 x-default among 2 language alternates, expected exactly one/);
   } finally {
     t.done();
@@ -173,7 +173,7 @@ test('a page cannot claim a different URL is its own English copy', () => {
   const t = copyRepo();
   try {
     t.edit('index.html', `hreflang="en" href="${O}/"`, `hreflang="en" href="${O}/mobile-stock-verification.html"`);
-    bites(checkSite(t.dir), 'index.html', /hreflang en is https:\/\/poscess\.github\.io\/mobile-stock-verification\.html but this page is https:\/\/poscess\.github\.io\//);
+    bites(checkSite(t.dir), 'index.html', /hreflang en is https:\/\/poscessys\.github\.io\/mobile-stock-verification\.html but this page is https:\/\/poscessys\.github\.io\//);
   } finally {
     t.done();
   }
@@ -183,11 +183,11 @@ test('the sitemap has to learn a locale exists', () => {
   const t = copyRepo();
   try {
     const xml = t.read('sitemap.xml');
-    t.write('sitemap.xml', xml.replace(/  <url>\s*<loc>https:\/\/poscess\.github\.io\/fr\/<\/loc>[\s\S]*?<\/url>\n/, ''));
+    t.write('sitemap.xml', xml.replace(/  <url>\s*<loc>https:\/\/poscessys\.github\.io\/fr\/<\/loc>[\s\S]*?<\/url>\n/, ''));
     let run = checkSite(t.dir);
     bites(run, 'sitemap.xml', /omits fr\/index\.html, which Pages will serve/);
 
-    t.write('sitemap.xml', xml.replace(/  <url>\s*<loc>https:\/\/poscess\.github\.io\/<\/loc>[\s\S]*?<\/url>\n/, ''));
+    t.write('sitemap.xml', xml.replace(/  <url>\s*<loc>https:\/\/poscessys\.github\.io\/<\/loc>[\s\S]*?<\/url>\n/, ''));
     run = checkSite(t.dir);
     bites(run, 'sitemap.xml', /omits index\.html, which Pages will serve/);
   } finally {

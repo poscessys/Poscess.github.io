@@ -120,7 +120,7 @@ test('a page on a host this project does not serve is named', () => {
   try {
     t.edit('index.html', `<link rel="canonical" href="${O}/">`, `<link rel="canonical" href="https://wrong.github.io/">`);
     let run = checkSite(t.dir);
-    assert.match(run.out, /index\.html: canonical https:\/\/wrong\.github\.io\/ is not https:\/\/poscess\.github\.io\//);
+    assert.match(run.out, /index\.html: canonical https:\/\/wrong\.github\.io\/ is not https:\/\/poscessys\.github\.io\//);
 
     // No page spells an og:url today. Where one is added it must agree.
     t.edit('index.html', '</title>', '</title>\n  <meta property="og:url" content="https://other.example/">');
@@ -143,7 +143,7 @@ test('structured data names this project or says nothing useful', () => {
     assert.match(run.out, /structured data names "Someone Else Ltd" as the organisation, not Poscess/);
 
     t.write('retail-pos-go-live-checklist.html', t.read('retail-pos-go-live-checklist.html').replace('"Someone Else Ltd"', '"Poscess"'));
-    t.edit('retail-pos-go-live-checklist.html', '"url": "https://poscess.github.io/"', '"url": "https://cdn-partner.example/"');
+    t.edit('retail-pos-go-live-checklist.html', '"url": "https://poscessys.github.io/"', '"url": "https://cdn-partner.example/"');
     run = checkSite(t.dir);
     assert.match(run.out, /structured data points at https:\/\/cdn-partner\.example\/, not at /);
 
@@ -290,7 +290,7 @@ test('a guide is a page, a markdown twin, and an entry in llms.txt', () => {
     assert.match(run.out, /retail-pos-hardware-checklist\.md: is a stub next to a full page/);
 
     t.write('retail-pos-hardware-checklist.md', `# Retail POS hardware checklist\n\n${'steps for verifying a till, a scale and a printer in front of the shop. '.repeat(8)}`);
-    t.edit('llms.txt', 'https://poscess.github.io/retail-pos-hardware-checklist.md', 'https://poscess.github.io/retail-pos-something-else.md');
+    t.edit('llms.txt', 'https://poscessys.github.io/retail-pos-hardware-checklist.md', 'https://poscessys.github.io/retail-pos-something-else.md');
     run = checkSite(t.dir);
     assert.match(run.out, /llms\.txt: does not list retail-pos-hardware-checklist/);
   } finally {
@@ -312,7 +312,7 @@ test('the identity file is the only place these facts are decided', () => {
     run = checkSite(t.dir);
     assert.match(run.out, /index\.html: does not carry assets\/brand\/gone\.svg/);
 
-    t.edit('scripts/site-identity.mjs', 'servedOrigin: "https://poscess.github.io"', 'servedOrigin: "https://other.github.io"');
+    t.edit('scripts/site-identity.mjs', 'servedOrigin: "https://poscessys.github.io"', 'servedOrigin: "https://other.github.io"');
     run = checkSite(t.dir);
     const moved = findings(run.out).filter((f) => f.includes('canonical'));
     assert.ok(moved.length >= 15, `only ${moved.length} pages noticed the origin move:\n${run.out}`);

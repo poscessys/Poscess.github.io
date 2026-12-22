@@ -42,4 +42,4 @@ Use this checklist to configure and diagnose barcode scanners without corrupting
 
 Record the scanner, terminal, connection, tested barcode formats, offline result, failure cases, configuration backup, tester, date, and approval. Retest after scanner resets, driver changes, operating-system updates, POS upgrades, or catalog migrations.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

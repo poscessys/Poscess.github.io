@@ -44,6 +44,6 @@ Document the allowed reasons, time limits, tender rules, receipt requirements, a
 - Investigate differences and assign an owner and due date; do not force records to balance without evidence.
 - Retain approvals, transaction references, stock disposition, settlement status, exceptions, and review outcomes according to policy.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
 
 Related guide: [test retail POS discounts and promotions](retail-pos-discount-promotion-testing-checklist.md), including how discounted sales behave during returns and voids.

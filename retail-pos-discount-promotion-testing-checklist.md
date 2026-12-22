@@ -47,6 +47,6 @@ Use boundary values rather than testing only obvious success cases. Include zero
 - Keep the approved rule, test evidence, deployment time, affected locations, rollback plan, and final reconciliation together.
 - Remove or disable expired rules and verify they cannot be revived by an offline device or restored configuration.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
 
 Related guide: [test retail POS tax and invoice configuration](retail-pos-tax-invoice-testing-checklist.md) alongside discount and promotion rules.

@@ -37,4 +37,4 @@
 - For an Online/Offline POS deployment, verify reconnection and synchronization without duplicate records.
 - Preserve the migration log, source export, mapping rules, reconciliation report, and approval together.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

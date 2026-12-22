@@ -49,4 +49,4 @@ Use approved examples with independently calculated expected results. Include pr
 - Review failed synchronization, manual price overrides, unusual zero tax, numbering gaps, and differences between billing and accounting exports.
 - Retain configuration history and test evidence according to applicable accounting, tax, and privacy requirements.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

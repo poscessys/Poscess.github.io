@@ -33,4 +33,4 @@ When a cash drawer does not open, protect the completed sale and the till audit 
 
 After repair, run one controlled cash sale and one authorized manual-open test. Confirm the drawer does not open for disallowed tenders, failed payments, cancelled sales, or unauthorized users. Reconcile cash and retain the incident evidence according to shop policy.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

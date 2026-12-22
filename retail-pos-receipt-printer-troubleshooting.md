@@ -32,4 +32,4 @@ When a receipt does not print, protect the transaction before touching cables or
 
 After repair, reprint one known completed bill and label duplicate copies according to shop policy. Reconcile the bill count, payment records, print queue, and any manual receipt log before returning the till to service.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

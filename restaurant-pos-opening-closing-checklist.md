@@ -36,5 +36,5 @@
 
 Retain the opening count, closing reconciliation, exception notes, terminal settlement, and backup result according to local accounting and privacy rules. Test restoration separately; a successful backup message alone does not prove recovery.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
 

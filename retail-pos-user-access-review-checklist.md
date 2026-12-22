@@ -42,4 +42,4 @@ Use this checklist to review who can use a retail POS or Billing Software system
 - Record removals, reductions, exceptions, owners, due dates, and evidence of completion.
 - Repeat after material system or staffing changes and on a defined periodic schedule.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

@@ -23,5 +23,5 @@ Record the expected amount, physical or external settlement amount, variance, in
 
 Retain the signed count, POS close report, terminal batch report, cash-drop records, refund and void evidence, unresolved synchronization list, and handover note according to the store's legal and accounting requirements.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
 

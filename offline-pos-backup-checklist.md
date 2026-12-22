@@ -29,4 +29,4 @@ Also decide how long checkout can remain unavailable. That answer determines whe
 
 An Offline POS can keep billing through an internet outage, but its local storage can still fail. A self-hosted Online/Offline POS can share data across devices, but the server operator then owns database backups, monitoring, and recovery. Choose the deployment model and recovery plan together.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

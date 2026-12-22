@@ -37,7 +37,7 @@ Do not treat a browser demo as hardware or deployment acceptance. Run these chec
 - Schedule opening, midday, and closing checks for sales totals, cash, stock, printers, and sync status.
 - Write down support contacts, application version, device names, and the rollback decision time.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
 
 Related guide: [test retail POS discounts and promotions](retail-pos-discount-promotion-testing-checklist.md) before rollout.
 

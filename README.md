@@ -1,6 +1,6 @@
 # Poscess — the Pages hub
 
-This repository is the public GitHub Pages site for [Poscess](https://poscess.github.io/):
+This repository is the public GitHub Pages site for [Poscess](https://poscessys.github.io/):
 one link hub (`index.html`) and the operator guides that live beside it. It
 publishes no application code; the applications are proprietary software and
 their source repositories are private. Downloads are published on the
@@ -8,7 +8,7 @@ their source repositories are private. Downloads are published on the
 
 **Status: Version 1.0.0 of this fork, committed and checked, not yet served.**
 `package.json` carries the version, and the check refuses to let the two files
-disagree. Nothing at `poscess.github.io` answers until Pages is enabled for this
+disagree. Nothing at `poscessys.github.io` answers until Pages is enabled for this
 repository, which is a click in its settings and not something a commit can do:
 every canonical, the sitemap, `robots.txt` and the IndexNow key file already
 point at that host, so a push publishes exactly what is committed here the
@@ -43,7 +43,7 @@ has no variables; `scripts/check-site.mjs` compares every spelling on every page
 against that one file and fails, naming the page, when they disagree.
 
 The canonical origin is therefore **the host that actually serves these pages**
-while `customDomainLive` is `false` — today `poscess.github.io`. The product
+while `customDomainLive` is `false` — today `poscessys.github.io`. The product
 domain `www.poscess.com` is declared in the identity file and not yet bought.
 A `rel=canonical`, a sitemap `<loc>` or an IndexNow submission aimed at a domain
 that answers NXDOMAIN tells every crawler the copy worth indexing lives

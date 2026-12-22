@@ -84,7 +84,7 @@ test('a sitemap entry on a host this submission cannot speak for is refused by n
 test('a malformed URL is named as one, not raised as a stack trace', () => {
   const t = copyRepo();
   try {
-    t.write('sitemap.xml', t.read('sitemap.xml').replace('https://poscess.github.io/fr/', 'not a url'));
+    t.write('sitemap.xml', t.read('sitemap.xml').replace('https://poscessys.github.io/fr/', 'not a url'));
     const run = submit(t, { mode: 'accepted' });
     assert.equal(run.code, 1);
     assert.match(run.out, /submit-indexnow: sitemap\.xml lists "not a url", which is not a URL/);
@@ -167,7 +167,7 @@ test('a key file the host cannot answer for is not read as a rejection', () => {
     const run = submit(t, { mode: 'key-server-error' });
     assert.equal(run.code, 1);
     assert.match(run.out, /the key file answered HTTP 503/);
-    assert.match(run.out, /fetch what poscess\.github\.io serves at that path/);
+    assert.match(run.out, /fetch what poscessys\.github\.io serves at that path/);
   } finally {
     t.done();
   }
@@ -204,7 +204,7 @@ test('a rejection quotes what IndexNow said', () => {
   try {
     const run = submit(t, { mode: 'rejected' });
     assert.equal(run.code, 1);
-    assert.match(run.out, /IndexNow answered HTTP 400 for \d+ URLs on poscess\.github\.io/);
+    assert.match(run.out, /IndexNow answered HTTP 400 for \d+ URLs on poscessys\.github\.io/);
     assert.match(run.out, /InvalidKey/);
     assert.match(run.out, /The key is not valid for the submitted host/);
     assert.match(run.out, new RegExp(`keyLocation https://${H}/${keyFile()}`));

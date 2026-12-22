@@ -31,5 +31,5 @@ Record the count scope, cutoff time, POS software version, export time, device s
 
 Useful measures include count accuracy by line, absolute quantity variance, value variance, recount rate, unexplained-adjustment rate, and recurring variance by item or location. A favorable total can hide offsetting shortages and overages, so review line-level differences.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
 

@@ -30,4 +30,4 @@ Reconcile POS sales, payment-terminal batches, cash, inventory movements, refund
 - Schedule a review for root cause, monitoring gaps, backup or restore failures, staff guidance, and tested prevention work.
 - Never describe a workaround as a permanent fix until the failure can no longer be reproduced under the relevant conditions.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

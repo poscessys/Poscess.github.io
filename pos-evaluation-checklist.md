@@ -34,4 +34,4 @@
 
 Record each requirement as verified, failed, unknown, or not applicable. Unknown is not the same as supported, especially for payments, taxes, hardware, and recovery.
 
-This checklist is published by [Poscess](https://poscess.github.io/), an offline-first point-of-sale software project. Poscess's application source, documentation, releases, and issue history can be inspected in the poscessys/POS repository.
+This checklist is published by [Poscess](https://poscessys.github.io/), an offline-first point-of-sale software project. Poscess's application source, documentation, releases, and issue history can be inspected in the poscessys/POS repository.

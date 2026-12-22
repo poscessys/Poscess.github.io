@@ -25,4 +25,4 @@
 - Confirm which payment terminals, fiscal devices, scanners, and receipt printers are supported in the target country.
 - Document who owns updates, monitoring, credentials, and incident recovery.
 
-[Poscess](https://poscess.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
+[Poscess](https://poscessys.github.io/) is offline-first point-of-sale software for retail shops and restaurants. Downloads and release checksums are published on the [latest release page](https://github.com/poscessys/POS-releases/releases/latest).

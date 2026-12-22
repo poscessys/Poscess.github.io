@@ -297,7 +297,7 @@ for (const f of pages.filter(isHub)) {
 
 /*
  * 10. A LABEL THAT PROMISES A HOST THE LINK DOES NOT GO TO.
- * "Website: [www.poscess.com](https://poscess.github.io/)" is the shape this
+ * "Website: [www.poscess.com](https://poscessys.github.io/)" is the shape this
  * rule exists for: a reader copies the label into a browser, and the label is
  * the domain that does not resolve yet. The URL rules above cannot see it,
  * because a bare host in link text is not a URL.

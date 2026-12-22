@@ -5,6 +5,6 @@ unset $(git rev-parse --local-env-vars)
 # at commit time; this is the pass that catches the commit made with
 # --no-verify and anything that drifted between commits.
 node scripts/check-site.mjs || {
-  echo "pre-push: this hub is what https://poscess.github.io serves, and the check above failed." >&2
+  echo "pre-push: this hub is what https://poscessys.github.io serves, and the check above failed." >&2
   exit 1
 }

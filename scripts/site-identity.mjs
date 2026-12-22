@@ -14,7 +14,7 @@
  * yet. A `rel=canonical`, an `og:url` or a sitemap `<loc>` pointing at a domain
  * that does not resolve tells a search engine that the real copy of the page
  * lives somewhere that answers NXDOMAIN, and the page stops ranking anywhere.
- * So `origin()` is the host actually serving these files - poscess.github.io
+ * So `origin()` is the host actually serving these files - poscessys.github.io
  * - until `customDomainLive` is set to true, which is the day the domain is
  * bought and Pages is configured with it. One boolean moves the canonicals, the
  * sitemap, robots.txt, llms.txt and the IndexNow submission together.
@@ -39,8 +39,8 @@ export const SITE = {
   // Flipped when www.poscess.com is bought and served by Pages.
   customDomainLive: false,
   canonicalOrigin: "https://www.poscess.com",
-  servedOrigin: "https://poscess.github.io",
-  servedHost: "poscess.github.io",
+  servedOrigin: "https://poscessys.github.io",
+  servedHost: "poscessys.github.io",
 
   // The only repository this hub links to: the public release channel. Source
   // repositories are private and are never named by a page.

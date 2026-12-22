@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://poscess.github.io/sitemap.xml
+Sitemap: https://poscessys.github.io/sitemap.xml
