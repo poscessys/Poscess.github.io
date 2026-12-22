@@ -6,7 +6,7 @@ publishes no application code; the applications are proprietary software and
 their source repositories are private. Downloads are published on the
 [latest release page](https://github.com/poscessys/POS-releases/releases/latest).
 
-**Status: Version 1.0.0 of this fork, committed and checked, not yet served.**
+**Status: Version 1.0.1 of this fork, committed and checked, not yet served.**
 `package.json` carries the version, and the check refuses to let the two files
 disagree. Nothing at `poscessys.github.io` answers until Pages is enabled for this
 repository, which is a click in its settings and not something a commit can do:
