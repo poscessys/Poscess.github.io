@@ -1,6 +1,6 @@
 {
   "name": "poscess-site",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "type": "module",
   "description": "The Poscess GitHub Pages hub: guides, checklists, and the sitemap that points at them.",

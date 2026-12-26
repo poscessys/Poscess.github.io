@@ -23,16 +23,16 @@ function named(run, file, re) {
 
 const readHere = (rel) => readFileSync(path.join(ROOT, rel), 'utf8');
 
-test('the release this checkout declares is 1.0.1, in both files that say it', () => {
-  assert.equal(JSON.parse(readHere('package.json')).version, '1.0.1', 'package.json does not carry the version this fork ships on');
-  assert.match(readHere('README.md'), /Version 1\.0\.1/, 'the README does not state the version');
+test('the release this checkout declares is 1.0.2, in both files that say it', () => {
+  assert.equal(JSON.parse(readHere('package.json')).version, '1.0.2', 'package.json does not carry the version this fork ships on');
+  assert.match(readHere('README.md'), /Version 1\.0\.2/, 'the README does not state the version');
   assert.equal(checkSite(ROOT).code, 0, 'the tree it publishes from is not coherent');
 });
 
 test('a version bump nobody documented is named on the file that lies', () => {
   const t = copyRepo();
   try {
-    t.edit('package.json', '"version": "1.0.1"', '"version": "1.1.0"');
+    t.edit('package.json', '"version": "1.0.2"', '"version": "1.1.0"');
     const run = checkSite(t.dir);
     const line = named(run, 'README.md', /does not state Version 1\.1\.0/);
     assert.ok(!line.startsWith('README.md: there is no'), `the wrong rule fired: ${line}`);
@@ -44,7 +44,7 @@ test('a version bump nobody documented is named on the file that lies', () => {
 test('a prerelease tag is not this project releasing', () => {
   const t = copyRepo();
   try {
-    t.edit('package.json', '"version": "1.0.1"', '"version": "1.0.1-rc.1"');
+    t.edit('package.json', '"version": "1.0.2"', '"version": "1.0.1-rc.1"');
     const run = checkSite(t.dir);
     named(run, 'package.json', /is not a release version like 1\.0\.0/);
   } finally {
@@ -55,7 +55,7 @@ test('a prerelease tag is not this project releasing', () => {
 test('a version that is not a string cannot be compared to anything', () => {
   const t = copyRepo();
   try {
-    t.edit('package.json', '"version": "1.0.1"', '"version": 1.0');
+    t.edit('package.json', '"version": "1.0.2"', '"version": 1.0');
     const run = checkSite(t.dir);
     named(run, 'package.json', /is not a release version like 1\.0\.0/);
   } finally {
@@ -66,7 +66,7 @@ test('a version that is not a string cannot be compared to anything', () => {
 test('a manifest that stopped being JSON is named, not raised', () => {
   const t = copyRepo();
   try {
-    t.write('package.json', `${t.read('package.json').replace('"version": "1.0.1",', '')},]`);
+    t.write('package.json', `${t.read('package.json').replace('"version": "1.0.2",', '')},]`);
     const run = checkSite(t.dir);
     named(run, 'package.json', /is not readable JSON/);
     assert.ok(!run.out.includes('node:internal'), `a raw stack leaked instead of a message:\n${run.out}`);
